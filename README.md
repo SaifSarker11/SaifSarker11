@@ -1,21 +1,38 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/header-light.svg">
+  <img alt="Md. Saif-Al Sarker. I build small language models, and the ML systems around them. Portrait redrawn in contribution squares." src="profile/header-dark.svg" width="100%">
+</picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="Md. Saif-Al Sarker — Software engineering student building AI / ML systems, Dhaka, Bangladesh" src="profile/cards/header-dark.svg" width="100%"></picture>
+I'm a software engineering student in Dhaka. My research asks how far a
+small language model can go on very little data: distillation, fine-tuning
+and synthetic data, aimed at narrow tasks where a frontier model is
+overkill. I'm currently a research intern with CCRI at Asia University,
+Taiwan, working on explainable deep learning for malicious network
+traffic.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="About me, as a git log" src="profile/cards/about-dark.svg" width="100%"></picture>
+Outside that, I build things end to end: a real-time social-deduction
+game set in 1757 Bengal, a filesystem database written from scratch in
+C++, and machine-learning experiments that sometimes turn into papers.
+The pinned repositories below are the honest version of that list.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="My stack" src="profile/cards/stack-dark.svg" width="100%"></picture>
+**Now**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub stats" src="profile/cards/stats-dark.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Languages by share of code" src="profile/cards/languages-dark.svg" width="49%"></picture>
+- Small-model amplification under data scarcity, tested on phishing and
+  DDoS detection
+- Deep learning and reinforcement learning, in that order
+- Precision livestock ML: poultry disease prediction from sensor data
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="Contribution streak" src="profile/cards/streak-dark.svg" width="100%"></picture>
+**Tools**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg"><img alt="Projects" src="profile/cards/projects-heading-dark.svg" width="100%"></picture>
+Python, Java, C++, TypeScript and Swift day to day. React and FastAPI
+when something needs a face, PostgreSQL and Supabase when it needs a
+memory, Flutter when it needs to be in a pocket.
 
-<a href="https://github.com/SaifSarker11/1757-RPG"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img alt="1757-RPG — Real-time social-deduction game: Bengal Sultanate vs the East India Company." src="profile/cards/project-1-dark.svg" width="49%"></picture></a> <a href="https://github.com/SaifSarker11/FeatherDB"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img alt="FeatherDB — A filesystem-based database built from scratch for SPL-1." src="profile/cards/project-2-dark.svg" width="49%"></picture></a> <a href="https://github.com/SaifSarker11/Elysian-Delicacies"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img alt="Elysian-Delicacies — Food delivery app with a full ordering flow." src="profile/cards/project-3-dark.svg" width="49%"></picture></a> <a href="https://github.com/SaifSarker11/Machine-Learning"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img alt="Machine-Learning — Machine-learning experiments and notebooks." src="profile/cards/project-4-dark.svg" width="49%"></picture></a>
+**Elsewhere**
 
-<a href="https://github.com/SaifSarker11"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img alt="GitHub" src="profile/cards/link-1-dark.svg" width="23%"></picture></a> <a href="https://www.linkedin.com/in/md-saif-al-sarker-7a0a48320/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img alt="LinkedIn" src="profile/cards/link-2-dark.svg" width="23%"></picture></a> <a href="https://www.x.com/SaifSarker11"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img alt="X" src="profile/cards/link-3-dark.svg" width="23%"></picture></a> <a href="mailto:msasarker2016@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img alt="Email" src="profile/cards/link-4-dark.svg" width="23%"></picture></a>
+[LinkedIn](https://www.linkedin.com/in/md-saif-al-sarker-7a0a48320/),
+[X](https://www.x.com/SaifSarker11),
+[Email](mailto:msasarker2016@gmail.com)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="git push origin main — everything up-to-date" src="profile/cards/footer-dark.svg" width="100%"></picture>
-
-</div>
+Code, break, fix, repeat.
