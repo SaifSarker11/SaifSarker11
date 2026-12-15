@@ -1,1 +1,0 @@
-{"dependencies":{"@fontsource/fraunces":"5.3.2","@fontsource/public-sans":"5.3.1","sharp":"0.35.6","subset-font":"2.10.0"},"engines":{"node":">=22"},"name":"saifsarker11-profile","private":true,"scripts":{"render":"node profile/render.mjs"},"type":"module"}
