@@ -60,7 +60,9 @@ async function hero(themeName) {
     parts.push(`<rect class="sq" style="--d:${d}s" x="${(px + x * step).toFixed(1)}" y="${(py + y * step).toFixed(1)}" width="${cell}" height="${cell}" fill="${t.portrait[idx]}"/>`);
   }
   // One gold rule under the portrait. Nothing else decorative.
-  parts.push(`<rect class="rise" style="--d:.9s" x="${px}" y="${py + size + 18}" width="${size}" height="3" fill="${t.accent}"/>`);
+  parts.push(`<defs><linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="portraitClip"><rect x="${px}" y="${py}" width="${size}" height="${size}"/></clipPath></defs>`);
+  parts.push(`<g clip-path="url(#portraitClip)"><rect class="sweep" x="${px - 160}" y="${py}" width="160" height="${size}" fill="url(#sweep)"/></g>`);
+  parts.push(`<rect class="rule" x="${px}" y="${py + size + 18}" width="${size}" height="3" fill="${t.accent}"/>`);
 
   // Name, one sentence, location. Left aligned, equal edges.
   const [first, ...rest] = config.name.split(' ');
@@ -68,7 +70,11 @@ async function hero(themeName) {
   parts.push(`<text class="rise" style="--d:.3s" x="${margin}" y="300" font-family="Fraunces,Georgia,serif" font-size="96" font-weight="600" fill="${t.ink}">${esc(rest.slice(1).join(' '))}</text>`);
   parts.push(`<text class="rise" style="--d:.5s" x="${margin}" y="372" font-family="'Public Sans',Helvetica,Arial,sans-serif" font-size="27" fill="${t.muted}">`);
   const words = config.sentence.split(' ');
-  const mid = Math.ceil(words.length / 2);
+  let mid = 1; let best = 1e9;
+  for (let i = 1; i < words.length; i++) {
+    const diff = Math.abs(words.slice(0, i).join(' ').length - words.slice(i).join(' ').length);
+    if (diff < best) { best = diff; mid = i; }
+  }
   parts.push(`<tspan x="${margin}" dy="0">${esc(words.slice(0, mid).join(' '))}</tspan>`);
   parts.push(`<tspan x="${margin}" dy="38">${esc(words.slice(mid).join(' '))}</tspan></text>`);
   parts.push(`<text class="rise" style="--d:.65s" x="${margin}" y="472" font-family="'Public Sans',Helvetica,Arial,sans-serif" font-size="21" fill="${t.accent}">${esc(config.location)}</text>`);
@@ -77,49 +83,107 @@ async function hero(themeName) {
   const css = `
     ${await fontFace('Fraunces', '@fontsource/fraunces', 'fraunces-latin-600-normal.woff', 600, chars)}
     ${await fontFace('Public Sans', '@fontsource/public-sans', 'public-sans-latin-400-normal.woff', 400, chars)}
-    .sq{transform-box:fill-box;transform-origin:center;animation:build .5s ease-out both;animation-delay:var(--d,0s)}
-    @keyframes build{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
-    .rise{animation:rise .7s ease-out both;animation-delay:var(--d,0s)}
-    @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    .sq{transform-box:fill-box;transform-origin:center;animation:build .55s cubic-bezier(.2,.9,.3,1.4) both,shimmer 7s ease-in-out infinite;animation-delay:var(--d,0s),calc(var(--d,0s) + 2.2s)}
+    @keyframes build{from{opacity:0;transform:scale(.2) rotate(45deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+    @keyframes shimmer{0%,18%,100%{opacity:1}8%{opacity:.45}}
+    .rise{animation:rise .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+    @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    .sweep{animation:sweep 7s ease-in-out infinite}
+    @keyframes sweep{0%,22%{transform:translateX(0);opacity:0}30%{opacity:1}52%,100%{transform:translateX(${420 + 320}px);opacity:0}}
+    .rule{transform-box:fill-box;transform-origin:left center;animation:rule 1s cubic-bezier(.2,.8,.2,1) .9s both}
+    @keyframes rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
     @media (prefers-reduced-motion:reduce){*{animation:none!important}}`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img"><title>${esc(config.name)}. ${esc(config.sentence)}</title><style>${css}</style>${parts.join('')}</svg>\n`;
+}
+
+
+const NOW = [
+  ['Small models, little data', 'Distillation, fine-tuning and synthetic data for narrow tasks, tested on phishing and DDoS detection.'],
+  ['Explainable network defence', 'Deep learning for malicious traffic classification that can say why it flagged a flow. CCRI, Asia University.'],
+  ['Precision livestock ML', 'Poultry disease prediction from sensor data, and feed formulation as an optimisation problem.'],
+];
+
+async function panel(themeName, kind) {
+  const t = THEMES[themeName];
+  const W = 1280; const margin = 72;
+  const parts = [];
+  let H;
+  if (kind === 'now') {
+    H = 470;
+    parts.push(`<rect width="${W}" height="${H}" fill="${t.ground}"/>`);
+    parts.push(`<text class="rise" style="--d:.05s" x="${margin}" y="92" font-family="Fraunces,Georgia,serif" font-size="52" font-weight="600" fill="${t.ink}">What I am working on</text>`);
+    NOW.forEach(([head, body], i) => {
+      const y = 168 + i * 104; const d = 0.25 + i * 0.22;
+      parts.push(`<rect class="sq" style="--d:${d}s" x="${margin}" y="${y - 24}" width="18" height="18" fill="${t.squares[4 - i]}"/>`);
+      parts.push(`<text class="rise" style="--d:${d + 0.08}s" x="${margin + 44}" y="${y}" font-family="'Public Sans',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="${t.ink}">${esc(head)}</text>`);
+      parts.push(`<text class="rise" style="--d:${d + 0.16}s" x="${margin + 44}" y="${y + 38}" font-family="'Public Sans',Helvetica,Arial,sans-serif" font-size="22" fill="${t.muted}">${esc(body)}</text>`);
+      if (i < NOW.length - 1) parts.push(`<line class="rule" x1="${margin}" y1="${y + 62}" x2="${W - margin}" y2="${y + 62}" stroke="${t.squares[1]}" stroke-width="1.5"/>`);
+    });
+  } else {
+    H = 300;
+    parts.push(`<rect width="${W}" height="${H}" fill="${t.ground}"/>`);
+    parts.push(`<text class="rise" style="--d:.05s" x="${margin}" y="92" font-family="Fraunces,Georgia,serif" font-size="52" font-weight="600" fill="${t.ink}">Tools</text>`);
+    const lines = [
+      'Python, Java, C++, TypeScript and Swift day to day.',
+      'React and FastAPI when something needs a face.',
+      'PostgreSQL and Supabase when it needs a memory, Flutter when it needs a pocket.',
+    ];
+    lines.forEach((line, i) => {
+      parts.push(`<rect class="sq" style="--d:${0.25 + i * 0.18}s" x="${margin}" y="${140 + i * 52}" width="14" height="14" fill="${t.squares[3 - i]}"/>`);
+      parts.push(`<text class="rise" style="--d:${0.33 + i * 0.18}s" x="${margin + 38}" y="${154 + i * 52}" font-family="'Public Sans',Helvetica,Arial,sans-serif" font-size="25" fill="${t.muted}">${esc(line)}</text>`);
+    });
+  }
+  const chars = `${config.name} ${config.sentence} ${config.location} What I am working on Tools ${NOW.flat().join(' ')} Python, Java, C++, TypeScript and Swift day to day. React and FastAPI when something needs a face. PostgreSQL and Supabase when it needs a memory, Flutter when it needs a pocket.`;
+  const css = `
+    ${await fontFace('Fraunces', '@fontsource/fraunces', 'fraunces-latin-600-normal.woff', 600, chars)}
+    ${await fontFace('Public Sans', '@fontsource/public-sans', 'public-sans-latin-400-normal.woff', 400, chars)}
+    ${await fontFace('Public Sans', '@fontsource/public-sans', 'public-sans-latin-700-normal.woff', 700, chars)}
+    .sq{transform-box:fill-box;transform-origin:center;animation:build .55s cubic-bezier(.2,.9,.3,1.4) both;animation-delay:var(--d,0s)}
+    @keyframes build{from{opacity:0;transform:scale(.2) rotate(45deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+    .rise{animation:rise .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+    @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+    .rule{transform-box:fill-box;transform-origin:left center;animation:rule 1.1s cubic-bezier(.2,.8,.2,1) .4s both}
+    @keyframes rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img"><style>${css}</style>${parts.join('')}</svg>\n`;
 }
 
 await mkdir(join(root, 'profile'), { recursive: true });
 for (const themeName of ['dark', 'light']) {
   await writeFile(join(root, `profile/header-${themeName}.svg`), await hero(themeName));
+  await writeFile(join(root, `profile/now-${themeName}.svg`), await panel(themeName, 'now'));
+  await writeFile(join(root, `profile/tools-${themeName}.svg`), await panel(themeName, 'tools'));
 }
 
 const readme = `<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/header-light.svg">
-  <img alt="Md. Saif-Al Sarker. I build small language models, and the ML systems around them. Portrait redrawn in contribution squares." src="profile/header-dark.svg" width="100%">
+  <img alt="Md. Saif-Al Sarker. I study how far small language models can go on very little data. Portrait redrawn in contribution squares." src="profile/header-dark.svg" width="100%">
 </picture>
 
-I'm a software engineering student in Dhaka. My research asks how far a
-small language model can go on very little data: distillation, fine-tuning
-and synthetic data, aimed at narrow tasks where a frontier model is
-overkill. I'm currently a research intern with CCRI at Asia University,
-Taiwan, working on explainable deep learning for malicious network
-traffic.
+I'm a software engineering student in Dhaka, and a research intern with
+CCRI at Asia University, Taiwan. My work sits where machine learning
+meets security and agriculture: small models under data scarcity,
+explainable detection of malicious network traffic, and sensor-based
+poultry health prediction.
 
-Outside that, I build things end to end: a real-time social-deduction
-game set in 1757 Bengal, a filesystem database written from scratch in
-C++, and machine-learning experiments that sometimes turn into papers.
-The pinned repositories below are the honest version of that list.
+Outside research I build things end to end, a real-time
+social-deduction game set in 1757 Bengal and a filesystem database
+written from scratch in C++ among them. The pinned repositories below
+are the honest version of that list, and the contribution graph under
+them is the honest version of my consistency.
 
-**Now**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/now-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/now-light.svg">
+  <img alt="What I am working on: small models on little data, explainable network defence, precision livestock ML." src="profile/now-dark.svg" width="100%">
+</picture>
 
-- Small-model amplification under data scarcity, tested on phishing and
-  DDoS detection
-- Deep learning and reinforcement learning, in that order
-- Precision livestock ML: poultry disease prediction from sensor data
-
-**Tools**
-
-Python, Java, C++, TypeScript and Swift day to day. React and FastAPI
-when something needs a face, PostgreSQL and Supabase when it needs a
-memory, Flutter when it needs to be in a pocket.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/tools-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/tools-light.svg">
+  <img alt="Tools: Python, Java, C++, TypeScript, Swift, React, FastAPI, PostgreSQL, Supabase, Flutter." src="profile/tools-dark.svg" width="100%">
+</picture>
 
 **Elsewhere**
 
@@ -135,4 +199,4 @@ await writeFile(join(root, 'preview.html'), `<!doctype html><meta charset="utf-8
 .wrap{max-width:900px;margin:auto}img{width:100%;display:block}p,li{font-family:-apple-system,Helvetica,Arial,sans-serif;line-height:1.6}</style>
 <section class="dark"><div class="wrap"><img src="profile/header-dark.svg" alt=""></div></section>
 <section class="light"><div class="wrap"><img src="profile/header-light.svg" alt=""></div></section>\n`);
-console.log('Rendered header (dark + light), README.md, preview.html');
+console.log('Rendered header, now, tools (dark + light), README.md, preview.html');

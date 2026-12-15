@@ -1,33 +1,32 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/header-light.svg">
-  <img alt="Md. Saif-Al Sarker. I build small language models, and the ML systems around them. Portrait redrawn in contribution squares." src="profile/header-dark.svg" width="100%">
+  <img alt="Md. Saif-Al Sarker. I study how far small language models can go on very little data. Portrait redrawn in contribution squares." src="profile/header-dark.svg" width="100%">
 </picture>
 
-I'm a software engineering student in Dhaka. My research asks how far a
-small language model can go on very little data: distillation, fine-tuning
-and synthetic data, aimed at narrow tasks where a frontier model is
-overkill. I'm currently a research intern with CCRI at Asia University,
-Taiwan, working on explainable deep learning for malicious network
-traffic.
+I'm a software engineering student in Dhaka, and a research intern with
+CCRI at Asia University, Taiwan. My work sits where machine learning
+meets security and agriculture: small models under data scarcity,
+explainable detection of malicious network traffic, and sensor-based
+poultry health prediction.
 
-Outside that, I build things end to end: a real-time social-deduction
-game set in 1757 Bengal, a filesystem database written from scratch in
-C++, and machine-learning experiments that sometimes turn into papers.
-The pinned repositories below are the honest version of that list.
+Outside research I build things end to end, a real-time
+social-deduction game set in 1757 Bengal and a filesystem database
+written from scratch in C++ among them. The pinned repositories below
+are the honest version of that list, and the contribution graph under
+them is the honest version of my consistency.
 
-**Now**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/now-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/now-light.svg">
+  <img alt="What I am working on: small models on little data, explainable network defence, precision livestock ML." src="profile/now-dark.svg" width="100%">
+</picture>
 
-- Small-model amplification under data scarcity, tested on phishing and
-  DDoS detection
-- Deep learning and reinforcement learning, in that order
-- Precision livestock ML: poultry disease prediction from sensor data
-
-**Tools**
-
-Python, Java, C++, TypeScript and Swift day to day. React and FastAPI
-when something needs a face, PostgreSQL and Supabase when it needs a
-memory, Flutter when it needs to be in a pocket.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/tools-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/tools-light.svg">
+  <img alt="Tools: Python, Java, C++, TypeScript, Swift, React, FastAPI, PostgreSQL, Supabase, Flutter." src="profile/tools-dark.svg" width="100%">
+</picture>
 
 **Elsewhere**
 

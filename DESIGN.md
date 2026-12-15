@@ -33,8 +33,11 @@ Taste Skill and UI/UX Pro Max. Applied to this surface:
 6. No eyebrow labels, no tracked capitals, no middle-dot meta strings,
    no arrows glued to links, no emoji as icons.
 7. No invented metrics. Numbers come from GitHub itself or not at all.
-8. Motion once, on load, under two seconds. No loops. The resting
-   state is the finished hero; `prefers-reduced-motion` shows it still.
+8. Motion is orchestrated, not scattered: the portrait builds in a
+   ripple, a light sweep crosses it, the gold rule draws, sections
+   rise in stagger. After the entrance, one slow shimmer wave crosses
+   the portrait every seven seconds. Nothing else loops. The resting
+   state is the finished design; `prefers-reduced-motion` shows it still.
 9. About 80 words on the first screen. Plain copy, active voice,
    sentence case.
 10. Contrast at least 4.5:1 for text. Alt text on the hero image.
