@@ -1,0 +1,165 @@
+{
+  "username": "SaifSarker11",
+  "name": "SAIF SARKER",
+  "role": "Software Engineering student building AI and systems projects",
+  "location": "Bangladesh",
+  "avatar": "profile/avatar.jpg",
+  "crop": {
+    "px": {
+      "left": 126,
+      "top": 69,
+      "size": 560
+    },
+    "circle": true
+  },
+  "about": [
+    {
+      "msg": "building Avi-Beacon, a time series based deep learning framework to predict avian influenza outbreak",
+      "when": "future"
+    },
+    {
+      "msg": "1757-RPG, a real-time, interactive social-deduction game",
+      "when": "4th semester"
+    },
+    {
+      "msg": "FeatherDB, a file-based SQL engine in C++",
+      "when": "3rd semester"
+    },
+    {
+      "msg": "Reinforcement Learning from Stanford's CS234 led by Emma Brunskill",
+      "when": "current exploration"
+    },
+    {
+      "msg": "started Software Engineering at IUT",
+      "when": "first year"
+    }
+  ],
+  "stack": [
+    {
+      "name": "C++",
+      "icon": "siCplusplus"
+    },
+    {
+      "name": "C",
+      "icon": "siC"
+    },
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "Java",
+      "icon": "siOpenjdk"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "siJavascript"
+    },
+    {
+      "name": "HTML5",
+      "icon": "siHtml5"
+    },
+    {
+      "name": "CSS",
+      "icon": "siCss"
+    },
+    {
+      "name": "Node.js",
+      "icon": "siNodedotjs"
+    },
+    {
+      "name": "SQLite",
+      "icon": "siSqlite"
+    },
+    {
+      "name": "MySQL",
+      "icon": "siMysql"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "siScikitlearn"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "GitHub",
+      "icon": "siGithub"
+    },
+    {
+      "name": "Linux",
+      "icon": "siLinux"
+    },
+    {
+      "name": "LaTeX",
+      "icon": "siLatex"
+    },
+    {
+      "name": "VS Code",
+      "icon": null
+    }
+  ],
+  "projects": [
+    {
+      "name": "1757 RPG",
+      "url": "https://github.com/SaifSarker11/1757-RPG",
+      "desc": "A role-playing game project.",
+      "language": null,
+      "tags": [
+        "Game"
+      ]
+    },
+    {
+      "name": "FeatherDB",
+      "url": "https://github.com/SaifSarker11/FeatherDB",
+      "desc": "A file-based SQL database engine written in C++ for Software Project Lab 1.",
+      "language": "C++",
+      "tags": [
+        "SQL",
+        "Storage"
+      ]
+    },
+    {
+      "name": "N-Queens Problem",
+      "url": "https://github.com/SaifSarker11/N-Queens-Problem",
+      "desc": "Places N queens on an N by N board so that no two queens attack each other.",
+      "language": null,
+      "tags": [
+        "Algorithms",
+        "Backtracking"
+      ]
+    },
+    {
+      "name": "Duel Destiny",
+      "url": "https://github.com/SaifSarker11/Duel-Destiny",
+      "desc": "A duel game project.",
+      "language": null,
+      "tags": [
+        "Game"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/saif_rekras__11/?hl=en",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/SaifSarker11",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/md-saif-al-sarker-7a0a48320/",
+      "icon": "siLinkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:sarkermsa1995@gmail.com",
+      "icon": "siGmail"
+    }
+  ]
+}

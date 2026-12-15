@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="96" viewBox="0 0 300 96" role="img">
+<style>@font-face{font-family:JB;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAOwAA8AAAAAB2wAAANYAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwAVBEICoNMgn0LFgABNgIkAygEIAWEJgcgGwAGyC4KbHdkMG6Fk5440Tg30o9sEQ//r9O670v2OJIzzFARL3VJtec43bSLFVZTLWHNVAKA/t4u34lVhM1VkCNoM5d/ATC90ZJlJp1QdOn/svzTqdkWWjzUf3+q5lECGE8eBjwYwAiHxsJEP4dGx5hWoJKXpq4JtEBqvYLEvADQ3WmDHUpqh2PJsbQk7fFCgSYgSUIm1NSFQGGoMIS16xMzgS6HCijcXE7E+LELp1AzcBF7dydgwKQiMEyLC5crGoGOQMgBNG6pS0LI5OlwehZqpBbxILBlLI7jlLESJNo0afiDm1cDeNBITdm//yf7N6aOBMIDf++TxqePMBJFCA0JfRExFvGO07WIgLM3yhoJPYTcQESIenoWpIMgfY9MSNETIEBChr5IAn2RrQSaGpLcSB5l6jRVmKjGiupLz1ZXqlxAxR0qeoAC9AW6oQM3MRDoC0BIFUGsYHZzWFn0mNAsa+2aQsW+1nvR+VaWOfO5aD0NLN6Xk7tepCKKe/WX+7vejyhalzpeLaPMimhPpfZtNetYlXdclaWyxg0PiA7KLsncoKZbC7LO/aK1C3p6y/Ot56Pzpuy60vHswY8eb8n1wMaBr0su+m/bdyovMa0hp2JyBt8sEWRs76Jvu6ugpApVZvs6S4l3TXkYdWyec57Idff4r7ETEiVeu12zqyMOH7tmYH7qFEnqvJNbV6fxI3gR21epx1dvpsxad88k8fArR2C1KSpTwqqNS/cP6RsQMDt0+fD9Q3unN0G9KZ3jj0dFHY8vH0vjkVHX1luW+gG2gjQ9643PIyDNz3/9evrfJ3os/a2RZV/Cx289BD7+6I2f7/938pukf4W6BIK/8/JbCvPfhTEQelCkg/IZckEvToRQUMcN+EigiCfhkkN1AeyXSSi1ZCJvw7O+EAxDPWLS8Cxm5hvD3HilWDNYNF83Fk8QNPXHuoZnsYem4jfqiYndcE3KNIuDlGlUp0KOKnVq1ELiVUGcvMrUadYqCa4ZTsIJ16hStiperergmmGUpJQUFEYXIxpzdifOJJ6T6aIVBz/f7oJr0cnrJcIoyZlgMheoGuJBkspLUb0qFdZ6Bx+kFu6XYPgSIEgL1RvJyNSoU7/nU06qAq6J7MKoMo++AElXVkUJBAA=) format('woff2')}
+text{font-family:JB,'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+.l0{fill:#F1E2DD}.l1{fill:#F7C6BF}.l2{fill:#F08A80}.l3{fill:#E1141A}.l4{fill:#9A0B10}.s0{fill:#f1e2dd}.s1{fill:#f5cfc9}.s2{fill:#f5b2aa}.s3{fill:#f08a80}.s4{fill:#e63b3c}.s5{fill:#c91117}.s6{fill:#9a0b10}
+.b{fill:#FBF3EC;stroke:#EAD3CC}
+.p,.f,.dr,.fl,.gr,.lt,.ty{animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:both;transform-box:fill-box;transform-origin:center}
+.n{animation:light 12s infinite both,glint 12s infinite both;transform-box:fill-box;transform-origin:center}
+.p{animation-name:pop}.f{animation-name:fade}.dr{animation-name:drop}.fl{animation-name:flip}.gr{animation-name:grow;transform-origin:top}.lt{animation-name:light}.ty{animation-name:light}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}3%{opacity:1;transform:scale(1.12)}4.5%{opacity:1;transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0;transform:translateY(8px)}4%{opacity:1;transform:none}88%{opacity:1;transform:none}94%,100%{opacity:0;transform:translateY(-4px)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-60px)}4%{opacity:1;transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}4%{opacity:1;transform:scaleX(1)}88%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes grow{0%{opacity:1;transform:scaleY(0)}25%{opacity:1;transform:scaleY(1)}88%{opacity:1;transform:scaleY(1)}94%{opacity:0;transform:scaleY(1)}100%{opacity:0;transform:scaleY(0)}}
+@keyframes light{0%{opacity:0}3%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
+@keyframes glint{0%{fill:#9A0B10}1.5%{fill:#FF8F88}4%,100%{fill:#9A0B10}}
+@media (prefers-reduced-motion:reduce){.p,.f,.dr,.fl,.gr,.lt,.ty,.n{animation:none!important}}</style>
+<rect class="b" x=".5" y=".5" width="299" height="95" rx="18"/>
+<path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#1E0B0C" transform="translate(36 32) scale(1.3333333333333333)"/>
+<text x="92" y="56" font-size="20" font-weight="700" fill="#1E0B0C" class="f" style="animation-delay:0.5s">Email</text>
+<rect class="l2 p" x="240" y="42" width="12" height="12" rx="2" style="animation-delay:0.60s"/>
+<rect class="l3 p" x="256" y="42" width="12" height="12" rx="2" style="animation-delay:0.70s"/>
+<rect class="l4 p" x="272" y="42" width="12" height="12" rx="2" style="animation-delay:0.80s"/>
+</svg>
