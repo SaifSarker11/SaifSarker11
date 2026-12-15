@@ -1,101 +1,21 @@
-# Hi 👋 I'm Md. Saif-Al Sarker
+<div align="center">
 
-### 💻 Software Engineering Student  
-☕ Interested in AI, ML, DL, and RL  
-🚀 Still learning. Still debugging. Still pushing commits.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="Md. Saif-Al Sarker — Software engineering student building AI / ML systems, Dhaka, Bangladesh" src="profile/cards/header-dark.svg" width="100%"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="About me, as a git log" src="profile/cards/about-dark.svg" width="100%"></picture>
 
-## 🌍 About Me
-- 📍 Based in Dhaka, Bangladesh  
-- 🖥️ Bio: [Saif's Bio](https://go.fliplink.me/view/3BC85E47-EB78-4509-9363-D252D3EB4347)
-- ✉️ Email: msasarker2016@gmail.com  
-- 🧠 Passionate about **Machine Learning**, **Deep Learning**, **Reinforcement Learning**
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="My stack" src="profile/cards/stack-dark.svg" width="100%"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub stats" src="profile/cards/stats-dark.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Languages by share of code" src="profile/cards/languages-dark.svg" width="49%"></picture>
 
-## 🚀 Skills
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="Contribution streak" src="profile/cards/streak-dark.svg" width="100%"></picture>
 
-### Languages
-<p align="left">
-  <a href="https://developer.apple.com/swift/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" width="36" /></a>
-  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" /></a>
-  <a href="https://www.oracle.com/java/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" /></a>
-  <a href="https://docs.microsoft.com/en-us/cpp/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" /></a>
-  <a href="https://docs.microsoft.com/en-us/cpp/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" /></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg"><img alt="Projects" src="profile/cards/projects-heading-dark.svg" width="100%"></picture>
 
-### Frontend
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" /></a>
-  <a href="https://www.w3.org/TR/CSS/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" /></a>
-  <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" /></a>
-</p>
+<a href="https://github.com/SaifSarker11/1757-RPG"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img alt="1757-RPG — Real-time social-deduction game: Bengal Sultanate vs the East India Company." src="profile/cards/project-1-dark.svg" width="49%"></picture></a> <a href="https://github.com/SaifSarker11/FeatherDB"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img alt="FeatherDB — A filesystem-based database built from scratch for SPL-1." src="profile/cards/project-2-dark.svg" width="49%"></picture></a> <a href="https://github.com/SaifSarker11/Elysian-Delicacies"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img alt="Elysian-Delicacies — Food delivery app with a full ordering flow." src="profile/cards/project-3-dark.svg" width="49%"></picture></a> <a href="https://github.com/SaifSarker11/Machine-Learning"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img alt="Machine-Learning — Machine-learning experiments and notebooks." src="profile/cards/project-4-dark.svg" width="49%"></picture></a>
 
-### Backend
-<p align="left">
-  <a href="https://fastapi.tiangolo.com/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="36" />
-  </a>
-</p>
+<a href="https://github.com/SaifSarker11"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img alt="GitHub" src="profile/cards/link-1-dark.svg" width="23%"></picture></a> <a href="https://www.linkedin.com/in/md-saif-al-sarker-7a0a48320/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img alt="LinkedIn" src="profile/cards/link-2-dark.svg" width="23%"></picture></a> <a href="https://www.x.com/SaifSarker11"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img alt="X" src="profile/cards/link-3-dark.svg" width="23%"></picture></a> <a href="mailto:msasarker2016@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img alt="Email" src="profile/cards/link-4-dark.svg" width="23%"></picture></a>
 
-### Database
-<p align="left">
-  <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" /></a>
-  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" /></a>
-  <a href="https://supabase.com/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="36" />
-  </a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="git push origin main — everything up-to-date" src="profile/cards/footer-dark.svg" width="100%"></picture>
 
-### Workflow Automation
-<p align="left">
-  <a href="https://n8n.io/">
-    <img src="https://avatars.githubusercontent.com/u/45487711?s=200&v=4" width="36" />
-  </a>
-</p>
-
-### Other
-<p align="left">
-  <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" /></a>
-  <a href="https://github.com/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="36" />
-  </a>
-  <a href="https://flutter.dev/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" /></a>
-  <a href="https://cloud.google.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" /></a>
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/SaifSarker11"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" /></a>
-  <a href="https://www.x.com/SaifSarker11"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" /></a>
-  <a href="https://www.linkedin.com/in/md-saif-al-sarker-7a0a48320/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" /></a>
-  <a href="https://www.facebook.com/saif.alsarker"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" /></a>
-  <a href="https://www.stackoverflow.com/users/28417350/md-saif-al-sarker"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" /></a>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=SaifSarker11&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SaifSarker11&theme=tokyonight" />
-</p>
-
----
-
-## ✨ Motto
-> “Code. Break. Fix. Repeat.”
-
----
-
-## 🚀 Future Goals
-- 🤖 Build impactful AI solutions for Bangladesh  
-- 📱 Launch real-world apps using SwiftUI  
-- 🌍 Contribute to open source projects  
-
+</div>
